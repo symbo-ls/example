@@ -35,6 +35,9 @@ export const Card = {
     },
     '@light': {
       background: 'white .8',
+      borderColor: 'gray12',
+      borderStyle: 'solid',
+      borderWidth: '1px',
       color: 'gray3',
       boxShadow: 'gray12 .35, 0 A A'
     }
