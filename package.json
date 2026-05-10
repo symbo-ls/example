@@ -25,6 +25,6 @@
     "eslint": "^6.1.0",
     "parcel-bundler": "^1.12.4",
     "parcel-plugin-svg-sprite": "^1.4.1",
-    "standard": "^13.1.0"
+    "standard": "^17.0.0"
   }
 }
